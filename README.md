@@ -1,3 +1,5 @@
+
+
 # MicroCBR
 
 MicroCBR: Case-based Reasoning on Spatio-temporal Fault Knowledge Graph for Microservices Troubleshooting
@@ -44,7 +46,7 @@ MicroCBR: Case-based Reasoning on Spatio-temporal Fault Knowledge Graph for Micr
 
 * instance_related: whether the kb is peculiar to instance or not
 * metrics: prometheus metrics, some of them rely on exporters
-  * index: index for queries from [QUERY.yaml](chaos-simulator/dev/METRIC.yaml)
+  * index: index for queries from [METRIC.yaml](chaos-simulator/config/METRIC.yaml)
 * traces: Jaeger traces
 * logs: k8s logs and application logs
 * cmd: command line operations
